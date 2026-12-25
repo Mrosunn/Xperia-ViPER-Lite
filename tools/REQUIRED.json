@@ -1,0 +1,34 @@
+{
+  "local": [
+    {
+      "level": 6,
+      "method": 8,
+      "name": "common/files/libv4a_re_arm.so",
+      "payload": "048fb37c297e6ddd3b7eea572fdacb389643da5cf65160e41eed5d8edadc3401",
+      "sha256": "d0c28d9fb3de548497b9a4a640efb9f2bd140b3160f1bfe67e60d9a6bcc75867"
+    },
+    {
+      "level": 6,
+      "method": 8,
+      "name": "common/files/libv4a_re_arm64-v8a.so",
+      "payload": "5ee1f59fb9ac334f563accc735e5ef99eee357c133ddd97ebed1bc3457985939",
+      "sha256": "a5362df592604832abe22d665f42e671b1c17f47fbf61ca0e1c7324e683ad500"
+    },
+    {
+      "level": 6,
+      "method": 8,
+      "name": "common/files/libv4a_re_arm64.so",
+      "payload": "5ee1f59fb9ac334f563accc735e5ef99eee357c133ddd97ebed1bc3457985939",
+      "sha256": "a5362df592604832abe22d665f42e671b1c17f47fbf61ca0e1c7324e683ad500"
+    },
+    {
+      "level": 6,
+      "method": 8,
+      "name": "common/files/libv4a_re_armeabi-v7a.so",
+      "payload": "048fb37c297e6ddd3b7eea572fdacb389643da5cf65160e41eed5d8edadc3401",
+      "sha256": "d0c28d9fb3de548497b9a4a640efb9f2bd140b3160f1bfe67e60d9a6bcc75867"
+    }
+  ],
+  "name": "Xperia-ViPER-Lite-0.1.0.zip",
+  "sha256": "a2093ad84c4c05372c8bd6cee858e06c2e02468ef466d5847d5ca8e9015bc8c1"
+}

@@ -1,0 +1,14 @@
+{
+  "android": 13,
+  "assets": {
+    "SHA256SUMS": "39c23271456777f9f5fde43376d9f48edea864f11104b89ee2616a49e4251cb7",
+    "Xperia-ViPER-Lite-0.1.0-kit.zip": "68aca7c29e0147cd7020277236368ace95357d625fdab23ff71511f976e11701",
+    "assemble.py": "6e7278939744e50ccfbd3313f876878d3c2e7a43c12499b1c8dcabcfc71c3d57"
+  },
+  "author": "MroSung",
+  "device": "XQ-BC72",
+  "firmware": "61.2.G.0.72A",
+  "package_id": "ViPER4Android-RE",
+  "project": "Xperia-ViPER-Lite",
+  "version": "0.1.0"
+}
